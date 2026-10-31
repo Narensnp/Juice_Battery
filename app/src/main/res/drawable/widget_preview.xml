@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static preview shown in the widget picker -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="220dp"
+    android:height="130dp"
+    android:viewportWidth="220"
+    android:viewportHeight="130">
+    <path
+        android:fillColor="#FF0B0F1A"
+        android:pathData="M18,0h184a18,18 0 0 1 18,18v94a18,18 0 0 1 -18,18h-184a18,18 0 0 1 -18,-18v-94a18,18 0 0 1 18,-18z" />
+    <!-- title -->
+    <path
+        android:fillColor="#FFC8FF3D"
+        android:pathData="M20,16h40v8h-40z" />
+    <!-- row 1: phone -->
+    <path android:fillColor="#FF8F9BB8" android:pathData="M20,40h70v7h-70z" />
+    <path android:fillColor="#FF1E2A40" android:pathData="M120,40h80v7h-80z" />
+    <path android:fillColor="#FF3DFFA0" android:pathData="M120,40h64v7h-64z" />
+    <!-- row 2: AirPods -->
+    <path android:fillColor="#FF8F9BB8" android:pathData="M20,66h60v7h-60z" />
+    <path android:fillColor="#FF1E2A40" android:pathData="M120,66h80v7h-80z" />
+    <path android:fillColor="#FFFFB443" android:pathData="M120,66h36v7h-36z" />
+    <!-- row 3: band -->
+    <path android:fillColor="#FF8F9BB8" android:pathData="M20,92h80v7h-80z" />
+    <path android:fillColor="#FF1E2A40" android:pathData="M120,92h80v7h-80z" />
+    <path android:fillColor="#FFA98BFF" android:pathData="M120,92h44v7h-44z" />
+</vector>

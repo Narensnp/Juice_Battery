@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Juice</string>
+    <string name="widget_name">Juice batteries</string>
+    <string name="widget_description">Battery levels of your phone, AirPods and other Bluetooth devices</string>
+
+    <string name="channel_monitor">Background monitoring</string>
+    <string name="channel_monitor_desc">Quiet notification that keeps Juice watching your devices</string>
+    <string name="channel_alerts">Battery alerts</string>
+    <string name="channel_alerts_desc">Low battery and fully charged alerts</string>
+    <string name="channel_case">AirPods case popup</string>
+    <string name="channel_case_desc">Shows AirPods and case battery when you open the case near your phone</string>
+    <string name="channel_reminders">Charge reminders</string>
+    <string name="channel_reminders_desc">Reminders for devices that don\'t share their battery level</string>
+</resources>
